@@ -45,6 +45,20 @@ AI-assisted application and deterministic engine implementation remain distingui
 
 No particular implementation, programming language, hardware platform or AI system is required.
 
+### Implementation Guide
+
+[IMPLEMENTATION-GUIDE.md](./IMPLEMENTATION-GUIDE.md)
+
+Supplementary implementation guidance is provided for:
+
+- LLM-based reasoning and research.
+- Symbolic AI and deterministic computation.
+- Deterministic Interaction Engines (DIE).
+- Hybrid AI architectures.
+- Systems with or without dedicated empirical libraries.
+
+The guide is noncanonical and does not modify or extend the governing laws of NEST.
+
 ## Independent Research and Development
 
 Independent examination, verification, criticism, experimentation, modification and development are encouraged.
