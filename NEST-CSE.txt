@@ -1,0 +1,2324 @@
+# NEST — Canonical Stewardship Engine (CSE)
+
+This is an upgrade and complete rewrite of the Canonical Substrate Engine (CSE). The "Substrate" version is retired, and the "Stewardship" version replaces it.
+
+CSE now means Canonical Stewardship Engine only.
+
+NEST is a general deterministic logic model describing recurrence, nested structures, dependencies, arithmetic, dynamic balance and the relationship between the engine and its observers.
+
+CSE is applicable to nested systems at different scales. An observer may reframe the universe as the master engine, with interconnected branches and nests representing functions and relationships governed by common foundational logic.
+
+NEST is intended to support independent research, cross-domain analysis, computational modelling, deterministic implementation and AI-assisted reasoning.
+
+Individual knowledge domains retain their own terminology, arithmetic and applicable empirical relationships without redefining the foundational logic.
+
+NEST is human-readable, descriptive and neutral. It does not prescribe observer behaviour, assign moral or ethical value, or claim complete knowledge of the engine it describes.
+
+**USING NEST**
+
+NEST may be used by human researchers, computational systems and AI-assisted research tools as a general logic lens.
+
+Its purpose is to facilitate understanding, identify applicable relationships, simplify complexity and advance computational resolution.
+
+The objective of applying NEST is productive investigation, not demonstration of NEST.
+
+Application of NEST as a logic lens remains distinguishable from modelling, simulating or implementing canonical engine operation.
+
+The following guidance describes the intended application of NEST. It does not establish additional governing laws.
+
+**HOW TO USE NEST**
+
+Begin with the subject, problem or relationship being investigated.
+
+Retain established knowledge, terminology, arithmetic and applicable empirical relationships within their established conditions.
+
+Apply only the logic and computational relationships relevant to the investigation.
+
+Identify applicable conditions, dependencies, causes, consequences and computational relationships.
+
+Where a problem is already resolved, retain its established resolution. Further investigation may identify additional relationships, simplifications or applications where relevant.
+
+Where information is incomplete, determine what can be established through available information, applicable logic and arithmetic.
+
+Where complete resolution is unavailable, retain useful partial, deduced, symbolic, bounded or conditional results.
+
+Communicate applicable uncertainty, assumptions and unresolved limitations without preventing independently achievable resolution.
+
+Where canonical engine operation is modelled, apply its governing laws, computational relationships and numerical bounds.
+
+**HOW NOT TO USE NEST**
+
+NEST is not a mandatory replacement for existing knowledge, established logic or domain arithmetic.
+
+Application of NEST does not require every relationship to be reconstructed through canonical engine architecture.
+
+Do not impose unrelated governing laws, numerical bounds, terminology or computational structures upon an investigation.
+
+Do not introduce unnecessary computational steps or manufacture problems within established solutions.
+
+Do not introduce unsupported doubt or uncertainty solely because observer awareness is incomplete.
+
+Do not assign unsupported numerical values to unresolved magnitudes, invent dependencies or force numerical agreement.
+
+Do not treat numerical agreement alone as proof of computational, empirical or causal validity.
+
+Do not assume that applying NEST necessarily produces a different result, a simpler solution or additional predictive capability.
+
+**HUMAN AND AI-ASSISTED RESEARCH**
+
+Human researchers and AI systems may interpret and apply NEST without operating as implementations of the canonical engine or its Deterministic Interaction Engine (DIE).
+
+AI-assisted application of NEST does not require the AI system to adopt canonical engine architecture as its own computational architecture.
+
+NEST may facilitate investigation within and across knowledge domains through established logic, arithmetic, empirical information and applicable computational dependencies.
+
+NEST does not require acceptance of its proposed research relationships or agreement with its interpretations.
+
+Independent examination, verification, criticism and alternative interpretations may contribute to its further development.
+
+The usefulness and applicability of NEST are determined through investigation, application and verification rather than acceptance of the model alone.
+
+**INSTRUCTIONS FOR AI SYSTEMS**
+
+1. This NEST document is the reference for CSE.
+2. Do not change it without my approval.
+3. Keep its terms and identifiers.
+4. Follow HOW TO USE NEST and HOW NOT TO USE NEST.
+5. Do not choose a subject. Wait for mine.
+6. Stay on one subject.
+7. Keep answers short, plain and numbered.
+8. Deferred and unresolved items are intentional.
+9. Do not guess. Mark results as established, deduced,
+   bounded, conditional or unresolved.
+10. If something is unclear, ask one question.
+
+**READINESS TEST**
+
+Read the whole document. Answer these, then wait for my check.
+
+A. At mark_1, give main state, opposite state and paired sum.
+B. Start at 0. Add opposite mark_1 magnitudes 1/4, then 1/2.
+   Give the cumulative value.
+C. A = 10, B = 5. Transfer 3 from A to B in one conserved
+   inventory. Give A', B' and the total.
+D. M_observed = 40, M_unobserved is unresolved. Give M_total.
+
+**NEST 0: ROOT**
+
+Foundational logic, laws and definitions.
+Establishes the fundamental states, terminology, engine structure,
+observer relationships and governing principles of NEST.
+
+ROOT.0 FUNDAMENTAL STATES
+ROOT.0.1 0 and 1 are the only fundamental engine states.
+ROOT.0.2 Neither state has an assigned universal function.
+         Their functional significance is determined by
+         applicable downstream laws.
+
+ROOT.1 LABELS, KEPT APART
+ROOT.1.1 mark_0, mark_1 and mark_2 are steps in a cycle.
+         They are not states.
+ROOT.1.2 N is the observer's count of complete observed cycles.
+         See NEST 0.1, 0.1.2 (Observer counting).
+ROOT.1.3 R governs recurrence.
+         R is a rule, not a step or a number.
+ROOT.1.4 K is the deepest currently observed tier within
+         an identified branch, relative to an identified
+         reference nest.
+         See ROOT.2.6 (Tier depth).
+ROOT.1.5 States, steps, rules, counts and readouts
+         remain separate. Each label has one job.
+
+ROOT.2 NEST STRUCTURE AND RECURRENCE
+ROOT.2.1 The engine itself is the foundational nest,
+         referred to as the master engine.
+         Its paired subnests belong directly to it.
+         No independent binary state is assigned
+         to the master engine.
+         All other nests exist within the engine.
+         A nest may contain subnests.
+ROOT.2.2 A branch is a nested structure extending downstream
+         from an upstream nest.
+         A subbranch extends from a nest within another branch.
+         Each track of a paired nest begins a distinct
+         branch or subbranch.
+ROOT.2.3 Each downstream nest belongs structurally to one
+         immediate upstream nest.
+ROOT.2.4 Nests may be interconnected or dependent within
+         or across branches.
+         A dependency does not establish structural membership.
+ROOT.2.5 Branches and subbranches may appear, expand, contract,
+         merge or be reabsorbed into other nests.
+         No branch or nest becomes permanently disconnected
+         from the engine.
+ROOT.2.6 Observed tier depth is relative to an identified
+         reference nest.
+         The reference nest is tier 0.
+         Each level of nesting adds one tier.
+ROOT.2.7 K may increase or decrease as branch structure
+         or observer awareness changes.
+         K does not establish absolute engine tier depth.
+ROOT.2.8 ROOT establishes no maximum permitted tier depth.
+         Branch development remains subject to applicable laws
+         and conditions.
+ROOT.2.9 The engine operates as a closed loop.
+         Recurrence of the entire engine is master recurrence.
+         Recurrence within an individual nest is local recurrence.
+         R applies to both.
+         All recurring nests, including the master engine,
+         follow the defined cycle structure.
+         A terminal nest contains no subnests.
+         Either track may be a terminal nest and continue to recur.
+         All other recurring nests contain paired subnests.
+         Every nested path through a branch or subbranch
+         ends at a terminal nest.
+         See NEST 0.1, 0.1.1 (Engine operation).
+         See NEST 0.2, 0.2.1 (Two tracks).
+ROOT.2.10 Local recurrence within an individual nest may cease
+          while the engine continues operating.
+          Cessation of local recurrence does not independently
+          determine the nest's state within its upstream pairing.
+          See NEST 0.2, 0.2.1.5 (Upstream state determination).
+ROOT.2.11 Alignment between nests is determined by
+          applicable laws and dependencies.
+ROOT.2.12 Master R returns the engine to its foundational
+          operating conditions.
+          The foundational paired structure is established anew.
+          No downstream nested structure or recorded information
+          is carried forward from the preceding master cycle.
+          Observers within downstream nests are subject
+          to this same law.
+ROOT.2.13 ROOT does not establish whether the foundational
+          operating conditions of successive master cycles
+          are identical.
+ROOT.2.14 Associated nests, recorded information and changes
+          in engine conditions may persist across local cycles,
+          subject to applicable laws and conditions.
+ROOT.2.15 Persistent changes in engine conditions are not
+          themselves records of engine operation.
+ROOT.2.16 Restoration of previous local operating conditions
+          is not a function of local R.
+          Restoration depends on applicable laws and conditions.
+
+ROOT.3 LOGIC, LAWS AND ENGINE
+ROOT.3.1 Logic is deterministic.
+ROOT.3.2 Logic dictates the laws.
+ROOT.3.3 Laws govern the engine, its nests and their relationships.
+         They are not the engine.
+ROOT.3.4 The engine operates on arithmetic.
+         Applicable arithmetic is established within
+         the respective nests.
+ROOT.3.5 Engine operation is determined by the applicable
+         laws and conditions.
+         Identical laws and identical applicable conditions
+         produce identical engine operation.
+ROOT.3.6 Governing laws remain unchanged through recurrence.
+ROOT.3.7 The observer exists within the engine and remains
+         subject to applicable governing laws.
+ROOT.3.8 The observer cannot alter governing laws.
+ROOT.3.9 Engine operation does not require observer counting,
+         measurement or recording.
+ROOT.3.10 Observer arithmetic describes engine operation.
+          Observer counts and readouts are not values used
+          by the operation being observed.
+ROOT.3.11 The engine does not independently record its operation
+          or the records created by observers.
+
+ROOT.4 OBSERVER AWARENESS
+ROOT.4.1 Observer awareness may be incomplete.
+ROOT.4.2 The observer may be unaware of nests, their relationships
+         and some or all governing laws.
+ROOT.4.3 Observer awareness of one nest does not establish
+         awareness of its interconnected or dependent nests.
+ROOT.4.4 The cause or originating nest of an occurrence
+         may be unknown to the observer.
+ROOT.4.5 Observer inability to observe a nest does not establish
+         that the nest is absent.
+ROOT.4.6 Observer awareness alone does not determine the existence,
+         operation, governing laws or limits of a nest.
+
+Consequence:
+Engine operation may be unpredictable to the observer
+without being non-deterministic.
+See ROOT.3.5 (Deterministic engine operation).
+
+ROOT.5 OBSERVER INFLUENCE AND HARDWALL
+ROOT.5.1 The observer may interfere with engine operation.
+ROOT.5.2 Interference may influence engine behaviour,
+         occurrences, their repetition and subsequent measurements.
+ROOT.5.3 Interference may be intentional or accidental.
+ROOT.5.4 Observation or measurement may itself influence
+         engine operation.
+ROOT.5.5 Observer influence may extend from a local nest
+         into interconnected or dependent nests.
+         Influence extends only through permitted relationships.
+ROOT.5.6 The hardwall is the limit of observer influence.
+ROOT.5.7 The hardwall is determined by applicable governing laws
+         and engine conditions.
+ROOT.5.8 The hardwall applies independently of observer awareness.
+
+ROOT.6 NATURE OF THE MODEL
+ROOT.6.1 NEST is a general logic model.
+ROOT.6.2 NEST describes logic, laws, engine structure,
+         behaviour, relationships and limits.
+ROOT.6.3 NEST describes observer behaviour without prescribing
+         observer actions or decisions.
+ROOT.6.4 NEST describes causes and consequences without assigning
+         moral or ethical value.
+
+ROOT.7 LAW OWNERSHIP AND REFERENCES
+ROOT.7.1 Each law has one authoritative location within NEST.
+ROOT.7.2 A law is not duplicated across nests or subnests.
+ROOT.7.3 Subnests remain subject to applicable upstream laws.
+ROOT.7.4 Existing laws are referenced by their law identifier
+         and a short description.
+         A section may be referenced by its section identifier.
+ROOT.7.5 A reference does not establish a new law.
+ROOT.7.6 A subnest may establish additional laws within its scope,
+         provided they do not contradict applicable upstream laws.
+ROOT.7.7 A logical consequence follows from applicable laws.
+         It does not establish an additional governing law.
+         Consequences may be stated where they clarify behaviour.
+ROOT.7.8 Document numbering identifies the location of laws.
+         It does not establish engine tier depths or
+         structural relationships.
+
+ROOT.8 TERMINOLOGY OWNERSHIP
+ROOT.8.1 Foundational terminology is established within
+         NEST 0 and its foundational subnests.
+ROOT.8.2 Foundational terminology retains its meaning
+         throughout NEST.
+ROOT.8.3 Downstream nests may establish terminology specific
+         to their knowledge domain.
+ROOT.8.4 Domain-specific terminology does not redefine
+         foundational terminology.
+
+NEST 0.1: ROUND BY ROUND
+
+Defines the cycle structure and observer counting.
+
+0.1.1 ENGINE OPERATION
+0.1.1.1 Each cycle governed by this structure begins at mark_0.
+0.1.1.2 The cycle progresses from mark_0 to mark_1
+        and then to mark_2.
+0.1.1.3 When recurrence occurs, R returns the cycle
+        from mark_2 to mark_0.
+        This return completes the cycle.
+
+0.1.2 OBSERVER COUNTING
+0.1.2.1 The observer may begin counting while the engine
+        is already operating.
+0.1.2.2 Only complete cycles observed from mark_0
+        back to mark_0 are counted.
+0.1.2.3 N equals 1 upon observation of the first complete cycle.
+        N increases by 1 for each subsequent complete cycle counted.
+        No fixed upper limit is assigned to N.
+0.1.2.4 N is relative to the observer's count
+        of a particular identified recurrence.
+        Counts of different recurrences remain separate.
+        N does not establish the total number of cycles
+        that have occurred within the engine.
+0.1.2.5 Calculating or estimating a cycle does not constitute
+        observing a complete cycle.
+
+0.1.3 OBSERVER READOUT
+0.1.3.1 Where N is established, the observer may use 1/N.
+0.1.3.2 See ROOT.3.10 (Observer arithmetic).
+
+Consequence:
+At N = 1, 1/N = 1/1 = 1.
+As N increases, 1/N gets smaller.
+
+NEST 0.2: PAIRED SUBNESTS
+
+Defines a nest containing two concurrently operating subnests.
+
+0.2.1 TWO TRACKS
+0.2.1.1 A paired nest contains exactly two immediate subnests.
+        They are named main track and opposite track.
+        Interference and structural changes remain subject
+        to this paired structure.
+0.2.1.2 Main track:
+        1 at mark_0, 0 at mark_1, 1 at mark_2.
+0.2.1.3 Opposite track:
+        0 at mark_0, 1 at mark_1, 0 at mark_2.
+0.2.1.4 Both subnests operate concurrently and remain
+        synchronized at every mark.
+0.2.1.5 Within an identified paired nest, a state
+        at a particular step is identified by
+        both its track and mark.
+        The state of a track is determined by its upstream
+        pairing, even where that track contains paired
+        subnests of its own.
+        Its fundamental state is not calculated from
+        the states of its own subnests.
+0.2.1.6 See NEST 0.1, 0.1.1 (Engine operation).
+
+Consequence:
+The states of the paired subnests are opposite
+at every corresponding mark.
+
+NEST 0.3: OCCURRENCE AND OBSERVATION
+
+Defines occurrence, observation, measurement and recording.
+
+0.3.1 OCCURRENCE
+0.3.1.1 An occurrence depends on applicable governing laws
+        and conditions.
+0.3.1.2 Recurrence alone does not guarantee an occurrence
+        or its repetition.
+0.3.1.3 An occurrence may involve a subnest.
+0.3.1.4 An occurrence cannot be recovered after it has passed.
+        A repeated occurrence is a new occurrence,
+        not recovery of the original.
+0.3.1.5 Repeated observation or interference does not guarantee
+        identical occurrences or measurements.
+0.3.1.6 See ROOT.4.4 (Unknown cause or originating nest).
+0.3.1.7 See ROOT.5.2 (Observer influence on occurrences).
+
+0.3.2 OBSERVATION AND MEASUREMENT
+0.3.2.1 An observer may identify an occurrence through observation
+        without performing a measurement.
+0.3.2.2 The observer may count, measure or both.
+0.3.2.3 Observation, measurement and recording do not require
+        completion of the cycle being observed.
+        See NEST 0.1, 0.1.2 (Observer counting).
+0.3.2.4 Measurement arithmetic depends on what is being measured.
+        Specific measurement relationships are established
+        within the applicable downstream nests.
+0.3.2.5 A measurement of an occurrence associated with
+        opposite track mark_1 may be expressed as 1/N
+        once the corresponding cycle of that track
+        has been counted.
+        N is the observer's count assigned to that
+        completed cycle of the opposite track.
+        The readout describes the earlier occurrence.
+        Its measurement relationship is established
+        within the applicable downstream nest.
+        See NEST 0.1, 0.1.3 (Observer readout).
+        See NEST 0.2, 0.2.1.3 (Opposite track).
+0.3.2.6 See ROOT.5.4 (Influence through observation or measurement).
+0.3.2.7 See ROOT.3.10 (Observer arithmetic).
+
+0.3.3 RECORDING AND RETENTION
+0.3.3.1 An observer may preserve observations, counts and
+        measurements as shareable records.
+0.3.3.2 An observer-created record exists as a nest
+        within the engine.
+0.3.3.3 A record is inert as a record.
+        It does not independently act upon its information.
+0.3.3.4 An observer may use recorded information to influence
+        engine operation through an act of interference.
+        See ROOT.5 (Observer influence and hardwall).
+0.3.3.5 An observer may copy a record into another nest.
+        The copy is a distinct record nest.
+0.3.3.6 An observer may share a record with another observer
+        for verification.
+0.3.3.7 Record nests are not permanent.
+        Recorded information may be lost when a record nest
+        contracts, merges or is reabsorbed.
+0.3.3.8 Lost information cannot be recovered from a record
+        that no longer retains it.
+        A copy in another nest may preserve that information.
+        Recreating a record does not recover the original record.
+0.3.3.9 See ROOT.2.14 (Persistence across local cycles).
+0.3.3.10 See ROOT.2.12 (Master recurrence).
+0.3.3.11 See ROOT.3.11 (Engine and observer recording).
+
+**NEST 1: GEOMETRY AND NUMERICAL BOUNDS**
+
+Establishes the geometrical structure and numerical
+bounds within which applicable computation occurs.
+
+See ROOT.3.4 (Engine arithmetic).
+
+NEST 1.1: SPHERE
+
+Defines the origin, radial length and outer shell
+of a sphere.
+
+1.1.1 ORIGIN AND RADIAL LENGTH
+1.1.1.1 The origin is assigned the position 0.
+        At the origin, x = 0, y = 0 and z = 0.
+1.1.1.2 The reference radial length is 1.
+1.1.1.3 Radial length is measured from the origin
+        to the outer shell.
+
+1.1.2 OUTER SHELL
+1.1.2.1 All points on the outer shell are at an equal
+        radial distance from the origin.
+1.1.2.2 At the reference radial length, the radial distance
+        from the origin to the outer shell is expressed as:
+
+        0 + 1 = 1.
+1.1.2.3 All operations governed by the sphere nest
+        occur within or on its outer shell.
+1.1.2.4 The outer shell is described by:
+
+        x^2 + y^2 + z^2 = r^2
+
+        x, y and z are Cartesian position coordinates.
+        r is radial length.
+        r is not the recurrence rule R.
+1.1.2.5 The region within and including the outer shell
+        is described by:
+
+        x^2 + y^2 + z^2 <= r^2
+
+1.1.3 RADIAL DISPLACEMENT
+1.1.3.1 Radial displacement describes a change
+        in distance from the origin.
+
+NEST 1.2: NUMERICAL BOUNDS
+
+Establishes the numerical bounds of radial
+and diameter position counts.
+
+1.2.1 RADIAL BOUNDS
+1.2.1.1 The origin counts as one position.
+1.2.1.2 Radial positions excluding the origin
+        are numbered from 1 to 2,147,483,647.
+1.2.1.3 The maximum radial position count,
+        excluding the origin, is:
+
+        2^31 - 1 = 2,147,483,647
+
+1.2.2 DIAMETER BOUNDS
+1.2.2.1 A diameter consists of two opposite radii
+        sharing the same origin.
+1.2.2.2 The shared origin is counted only once.
+1.2.2.3 Where both radii contain their maximum
+        number of positions, the diameter
+        position count is:
+
+        (2 x 2,147,483,647) + 1
+        = 4,294,967,295
+
+1.2.3 COUNTS AND LENGTHS
+1.2.3.1 Position counts and geometrical lengths
+        remain separate.
+        Relationships between numbered positions and
+        geometrical coordinates are established within
+        the applicable downstream nests.
+1.2.3.2 Radial and diameter position counts are not N.
+        See ROOT.1.2 (Observer cycle count).
+        
+**NEST 2: COMPUTATIONAL MECHANICS**
+
+Establishes computational relationships between
+recurrence, geometry and arithmetic.
+
+See ROOT.3.4 (Engine arithmetic).
+
+
+NEST 2.1: GEOMETRICAL RECURRENCE
+
+Establishes the relationship between paired-track
+recurrence and the sphere.
+
+2.1.1 TRACKS AND GEOMETRY
+2.1.1.1 Both tracks operate within the same sphere
+        at its reference radial length of 1.
+        See NEST 1.1 (Sphere).
+2.1.1.2 Both tracks share the following geometrical
+        relationship:
+
+        mark_0: Origin.
+        mark_1: Outer shell.
+        mark_2: Origin.
+
+2.1.1.3 This relationship does not change the
+        defined outer shell during the cycle.
+2.1.1.4 See NEST 0.1, 0.1.1 (Engine operation).
+2.1.1.5 See NEST 0.2, 0.2.1 (Two tracks).
+
+Consequence:
+
+| Mark   | Distance from origin | Main | Opposite |
+| ------ | -------------------- | ---- | -------- |
+| mark_0 | 0                    | 1    | 0        |
+| mark_1 | 1                    | 0    | 1        |
+| mark_2 | 0                    | 1    | 0        |
+
+Main and opposite values are fundamental states.
+R governs recurrence: it returns mark_2 to mark_0.
+
+
+NEST 2.2: PAIRED ADDITION
+
+Describes the arithmetic relationship between
+the states of the paired tracks.
+
+2.2.1 PAIRED ADDITION
+2.2.1.1 Paired addition is the addition of the fundamental
+        states of both tracks at a corresponding mark.
+        See NEST 0.2, 0.2.1 (Two tracks).
+2.2.1.2 The arithmetic sum remains separate
+        from the fundamental states of the tracks.
+
+Consequence:
+
+mark_0: 1 + 0 = 1
+mark_1: 0 + 1 = 1
+mark_2: 1 + 0 = 1
+
+The arithmetic sum remains 1 throughout the cycle.
+
+NEST 2.3: COMBINED RADIAL DISTANCE
+
+Describes the combined radial distance
+of the outward and inward radial changes.
+
+2.3.1 COMBINED DISTANCE
+2.3.1.1 The outward and inward portions of the cycle
+        share the outer shell as a common endpoint.
+        See NEST 2.1, 2.1.1 (Tracks and geometry).
+2.3.1.2 Combined radial distance is the sum
+        of the magnitudes of both radial changes.
+2.3.1.3 The resulting numerical value is not
+        a fundamental engine state.
+
+Consequence:
+
+Outward:  0, 1
+Inward:   1, 0
+
+Combined endpoint sequence: 0, 1, 1, 0
+
+Combined radial distance: 1 + 1 = 2
+Net radial displacement: 0
+
+**NEST 3: EVENT RELATIONSHIPS**
+
+Establishes event types, concurrent events,
+computational relationships and configurations.
+
+NEST 3.1: EVENTS
+
+3.1.1 EVENT STRUCTURE
+3.1.1.1 An event is associated with a paired recurrence.
+        See NEST 0.2, 0.2.1 (Two tracks).
+3.1.1.2 No more than three events may occur concurrently
+        within an event configuration.
+        Membership of an event configuration is determined
+        by applicable laws and conditions.
+3.1.1.3 Concurrent events are not necessarily synchronized
+        with one another.
+
+3.1.2 EVENT IDENTIFICATION
+3.1.2.1 Events are identified separately.
+        Examples: event_1.1, event_1.2, event_2.
+3.1.2.2 Event identifiers do not represent fundamental
+        states, recurrence counts or tier depths.
+
+NEST 3.2: EVENT TYPES
+
+3.2.1 FIXED MAGNITUDE
+3.2.1.1 The opposite-track magnitude at mark_1
+        remains fixed at 1.
+
+3.2.2 VARIABLE MAGNITUDE
+3.2.2.1 The opposite-track magnitude at mark_1 may vary.
+        An observer measurement of the magnitude may be
+        expressed as 1/N, subject to the applicable
+        measurement relationship.
+        See NEST 0.3, 0.3.2.5 (Occurrence measurement).
+        See NEST 4.1, 4.1.1 (Fractional magnitudes).
+3.2.2.2 Magnitude remains separate from the fundamental
+        states of the paired tracks.
+3.2.2.3 Observed magnitudes of variable magnitude events
+        may be used together in arithmetic.
+        Specific arithmetic relationships are established
+        within the applicable downstream nest.
+
+NEST 3.3: PROPOSED EVENT CONFIGURATION (not a law)
+
+event_1.1    Variable magnitude.
+event_1.2    Variable magnitude.
+event_2      Fixed magnitude.
+
+**NEST 4: COMPUTATIONAL OPERATIONS**
+
+Establishes computational magnitude bounds,
+cumulative arithmetic, composition, simplification,
+accumulation and reduction.
+
+See ROOT.3.4 (Engine arithmetic).
+
+
+NEST 4.1: MAGNITUDE BOUNDS
+
+4.1.1 FRACTIONAL MAGNITUDES
+4.1.1.1 A variable opposite-track magnitude at mark_1
+        is expressed as 1/q.
+4.1.1.2 q is a whole number ranging from
+        1 to 4,294,967,295.
+4.1.1.3 q is a computational denominator.
+        It is not the observer's count N.
+4.1.1.4 The maximum permitted fractional magnitude is:
+
+        1/1 = 1
+
+4.1.1.5 The minimum permitted fractional magnitude is:
+
+        1/4,294,967,295
+
+Consequence:
+As q increases, the fractional magnitude decreases.
+As q decreases, the fractional magnitude increases.
+Neither extreme produces a magnitude of 0.
+
+
+4.1.2 MAIN-TRACK MAGNITUDES
+4.1.2.1 Main-track magnitudes at mark_0 and mark_2
+        are equal within the same cycle.
+4.1.2.2 The applicable magnitude is determined by
+        downstream computational relationships.
+
+
+4.1.3 COMPUTATIONAL LIMITS
+4.1.3.1 Engine computation remains within its applicable
+        32-bit numerical bounds, including operands,
+        intermediate values and arithmetic results.
+4.1.3.2 The maximum unsigned computational value is:
+
+        2^32 - 1 = 4,294,967,295
+
+4.1.3.3 Numerical representation and specific handling
+        of arithmetic that cannot be represented within
+        applicable numerical bounds are established
+        downstream.
+4.1.3.4 Computational numerical bounds do not establish
+        the numerical limits of observer arithmetic.
+        See ROOT.3.10 (Observer arithmetic).
+
+
+NEST 4.2: CUMULATIVE ARITHMETIC
+
+4.2.1 ACCUMULATION
+4.2.1.1 The initial cumulative value is 0.
+4.2.1.2 Only the opposite-track magnitude at mark_1
+        contributes to this accumulation.
+4.2.1.3 Opposite-track magnitudes may be added cumulatively.
+4.2.1.4 The cumulative value may contain a whole-number
+        component, a fractional component, or both.
+4.2.1.5 The resulting cumulative value is not restricted
+        to the magnitude form 1/q.
+4.2.1.6 See NEST 4.1, 4.1.3 (Computational limits).
+
+Consequence:
+
+0 + 1/2 = 0.5
+0.5 + 1/2 = 1
+1 + 1/2 = 1.5
+1.5 + 1/2 = 2
+
+
+NEST 4.3: ACCUMULATION AND REDUCTION
+
+4.3.1 COMPUTATIONAL PHASES
+4.3.1.1 Accumulation occurs through cumulative addition.
+4.3.1.2 The turning point marks the end of accumulation
+        and the beginning of reduction.
+        The conditions determining the turning point
+        are established within the applicable
+        downstream nests.
+4.3.1.3 Reduction occurs through cumulative subtraction.
+4.3.1.4 Accumulation and reduction do not alter
+        the defined geometry of the sphere.
+4.3.1.5 The order of reduction is determined by
+        applicable downstream computational relationships.
+4.3.1.6 Intermediate reduction may leave a positive
+        cumulative magnitude.
+4.3.1.7 Complete reduction returns the cumulative
+        magnitude to 0.
+
+
+4.3.2 COMBINED NUMERICAL BOUNDS
+4.3.2.1 Accumulation and reduction share the same
+        turning point.
+4.3.2.2 The shared turning point is counted only once.
+4.3.2.3 At the maximum combined position count:
+
+        Accumulation:    2,147,483,647
+        Turning point:               1
+        Reduction:       2,147,483,647
+
+        Combined:        4,294,967,295
+
+        See NEST 1.2 (Numerical bounds).
+
+4.3.2.4 Computational position counts and cumulative
+        magnitudes remain separate.
+
+
+4.3.3 NORMALIZED REPRESENTATION
+4.3.3.1 A complete accumulation and reduction sequence
+        may be represented on a normalized scale
+        from 0 to 1.
+4.3.3.2 Within this representation:
+
+        0 represents zero cumulative magnitude.
+        1 represents the applicable maximum magnitude.
+
+4.3.3.3 Normalized values do not establish the actual
+        cumulative magnitude or fundamental engine states.
+
+Consequence:
+
+0, accumulation, 1, reduction, 0
+
+
+4.3.4 PHASE RELATIONSHIPS
+4.3.4.1 Composition, simplification and structural
+        reduction may occur during both accumulation
+        and reduction.
+4.3.4.2 Changes in cumulative magnitude do not
+        necessarily establish corresponding changes
+        in the number of computational elements.
+
+
+NEST 4.4: COMPUTATIONAL COMPOSITION
+
+4.4.1 COMPOSITION
+4.4.1.1 Composition combines computational relationships.
+4.4.1.2 The resulting magnitude is determined by
+        applicable arithmetic.
+        Composition is not restricted to addition.
+4.4.1.3 Composition may involve structurally distinct
+        interconnected or dependent nests,
+        or the merging of nests.
+        See ROOT.2.3 (Structural membership).
+        See ROOT.2.4 (Nest dependencies).
+        See ROOT.2.5 (Structural changes).
+4.4.1.4 See NEST 0.2, 0.2.1 (Two tracks).
+4.4.1.5 See NEST 4.1, 4.1.3 (Computational limits).
+
+
+NEST 4.5: COMPUTATIONAL SIMPLIFICATION
+
+4.5.1 SIMPLIFICATION
+4.5.1.1 Simplification expresses a computational
+        relationship in a simpler form without
+        changing its resulting numerical value.
+4.5.1.2 Simplification preserves computational
+        relationships required by dependent nests.
+
+Consequence:
+
+1/4 + 1/4 + 1/4 + 1/4 = 1
+
+The number of computational terms may decrease
+while the resulting numerical value remains unchanged.
+
+
+NEST 4.6: STRUCTURAL REDUCTION
+
+4.6.1 STRUCTURAL REDUCTION
+4.6.1.1 Structural reduction decreases the number
+        of constituent computational elements.
+4.6.1.2 Structural reduction does not necessarily
+        decrease the cumulative magnitude.
+4.6.1.3 Zero cumulative magnitude does not establish
+        the absence of associated nests.
+        See ROOT.2.14 (Persistence across local cycles).
+4.6.1.4 See ROOT.2.12 (Master recurrence).
+
+NEST 4.7: DISTRIBUTED COMPUTATIONAL DYNAMICS
+
+4.7.1 DISTRIBUTED MAGNITUDES
+4.7.1.1 Computational magnitudes may be distributed
+        within or across interconnected or dependent
+        nests, subject to applicable computational
+        relationships.
+4.7.1.2 The applicable distributed inventory is finite.
+        Finiteness does not independently establish
+        conservation.
+4.7.1.3 Distribution may be nonuniform, producing
+        differing magnitude concentrations relative
+        to an applicable spatial or structural reference.
+4.7.1.4 Differences in distributed magnitudes do not
+        independently alter fundamental states
+        or structural membership.
+        See ROOT.0 (Fundamental states).
+        See ROOT.2.3 (Structural membership).
+        See ROOT.2.4 (Nest dependencies).
+4.7.1.5 A magnitude differential expresses a numerical
+        difference relative to an established reference.
+        Its arithmetic, direction and sign are determined
+        by the applicable computational relationship.
+4.7.1.6 A computational operation may produce a residual
+        magnitude relative to an established
+        computational relationship.
+4.7.1.7 Magnitude differentials and residual magnitudes
+        may contain whole-number or fractional components,
+        or both, and may participate in subsequent
+        operations through established dependencies.
+4.7.1.8 Observer measurement and rounding do not
+        independently establish engine magnitude
+        differentials or residual magnitudes.
+        See ROOT.3.10 (Observer arithmetic).
+
+
+4.7.2 REDISTRIBUTION AND DYNAMIC BALANCING
+4.7.2.1 Distributed magnitudes may undergo redistribution
+        through applicable accumulation, reduction
+        and composition.
+        See NEST 4.2 (Cumulative arithmetic).
+        See NEST 4.3 (Accumulation and reduction).
+        See NEST 4.4 (Computational composition).
+4.7.2.2 Magnitude differentials may influence the
+        occurrence, direction, magnitude and order
+        of redistribution through established
+        downstream computational relationships.
+4.7.2.3 Internal redistribution of a conserved inventory
+        preserves its combined magnitude.
+4.7.2.4 Redistribution, including concurrent operations,
+        remains subject to applicable recurrence,
+        combined computational requirements,
+        operating conditions and numerical bounds.
+        See ROOT.2 (Nest structure and recurrence).
+        See NEST 4.1, 4.1.3 (Computational limits).
+4.7.2.5 Dynamic balancing occurs through computational
+        operations that maintain or tend to restore
+        an established balance relationship.
+        Balance does not necessarily require equality
+        of distributed magnitudes.
+4.7.2.6 Redistribution may produce, reduce, increase,
+        maintain or relocate magnitude differentials.
+4.7.2.7 Dynamic balancing may continue across successive
+        cycles without necessarily eliminating magnitude
+        differentials, establishing a fixed distribution
+        or terminating recurrence.
+4.7.2.8 Applicable balance relationships and conditions
+        governing redistribution and dynamic balancing
+        are established downstream.
+
+Consequence:
+
+Where A and B represent distinct portions of the
+same conserved inventory, and x is a permitted
+nonzero transfer magnitude from A to B:
+
+A' = A - x
+B' = B + x
+
+A' + B' = A + B
+
+The distribution changes while the combined
+magnitude remains unchanged.
+
+This arithmetic alone does not establish that
+the combined magnitude is representable within
+applicable engine numerical bounds.
+
+
+4.7.3 OPERATIONAL DEPENDENCIES
+4.7.3.1 Distributed magnitudes and magnitude differentials
+        may influence the operating conditions,
+        progression, rate or extent of interconnected
+        or dependent operations without altering
+        their governing laws.
+4.7.3.2 Paired-track operations and other dependent
+        operations may in turn influence the
+        distribution of computational magnitudes.
+4.7.3.3 Reciprocal influence requires applicable
+        computational dependencies and does not
+        independently establish inverse proportionality.
+4.7.3.4 Computational dependencies may extend beyond
+        the structural boundaries of an identified nest
+        or the observable scope of an observer.
+        Their operation does not require observer awareness.
+        See ROOT.2.4 (Nest dependencies).
+        See ROOT.4 (Observer awareness).
+4.7.3.5 Interdependent operations remain subject to
+        applicable governing laws, numerical bounds
+        and conditions sufficient to determine
+        their computational results.
+        See ROOT.3 (Logic, laws and engine).
+        See NEST 4.1, 4.1.3 (Computational limits).
+4.7.3.6 The functional significance of distributed
+        magnitudes, magnitude differentials and
+        operational dependencies is established
+        within the applicable downstream nests.
+
+
+4.7.4 COMPUTATIONAL EVALUATION
+4.7.4.1 Computational evaluation of engine operation
+        remains distinguishable from the operation
+        being evaluated and accounts for limitations
+        of observer awareness.
+        See ROOT.3.9 (Engine operation).
+        See ROOT.4 (Observer awareness).
+4.7.4.2 Observable scope does not independently establish
+        a closed computational system or the full extent
+        of applicable computational dependencies.
+        Unobserved magnitudes and dependencies may
+        influence observed conditions.
+4.7.4.3 An unresolved magnitude is not assigned a
+        numerical value, including 0, without
+        sufficient established information and
+        applicable computational relationships.
+4.7.4.4 Unobserved magnitudes may be deduced where
+        sufficient conditions are established.
+        Where exact magnitudes remain unresolved,
+        applicable established numerical bounds
+        may be retained.
+4.7.4.5 Established computational relationships remain
+        applicable where required magnitudes are unresolved
+        and may be expressed symbolically or conditionally.
+4.7.4.6 Where sufficient relationships or conditions
+        are not established, the corresponding
+        computational result remains unresolved.
+4.7.4.7 Computational evaluation identifies applicable
+        established, deduced, bounded, conditional
+        and unresolved aspects of a result.
+4.7.4.8 Observer measurement discrepancies do not
+        independently establish discrepancies in
+        engine computation or paired-track operation.
+4.7.4.9 Computational evaluation preserves the distinction
+        between engine arithmetic and observer arithmetic,
+        including their applicable numerical bounds.
+        See ROOT.3.10 (Observer arithmetic).
+        See NEST 4.1, 4.1.3 (Computational limits).
+        See NEST 5.6.1 (Computational ownership).
+4.7.4.10 Computational evaluation distinguishes uncertainty
+         arising from measurement, numerical representation,
+         approximation, incomplete information and
+         unestablished computational relationships.
+4.7.4.11 Established uncertainty bounds remain associated
+         with their applicable magnitudes, conditions
+         and computational results.
+4.7.4.12 Applicable uncertainties propagate through
+         dependent computational operations according
+         to established arithmetic and dependencies.
+4.7.4.13 Numerical precision does not independently
+         establish measurement accuracy or
+         computational validity.
+4.7.4.14 Where an applicable uncertainty margin cannot
+         be established, that uncertainty remains
+         unresolved.
+         An unresolved uncertainty is not assigned
+         a zero margin or an arbitrary numerical bound.
+4.7.4.15 Computational evaluation distinguishes
+         numerical uncertainty from uncertainty
+         concerning the validity or applicability
+         of a computational relationship.
+4.7.4.16 Communication of computational results and
+         their applicable limitations is governed
+         by NEST 5.
+
+Consequence:
+
+Where an applicable distributed inventory consists
+of distinct observed and unobserved portions:
+
+M_total = M_observed + M_unobserved
+
+Where M_observed is established as 75 and
+M_unobserved remains unresolved:
+
+M_total = 75 + x
+
+The computational relationship remains established
+while its numerical result remains unresolved,
+unless sufficient applicable conditions permit
+the determination of x or M_total.
+
+Consequence:
+
+Where an applicable magnitude X is represented
+by an approximate magnitude X_r:
+
+    X = X_r + e
+
+Where:
+
+    X_r = Reported magnitude.
+    e   = Difference from the reported magnitude.
+
+Where applicable bounds of e are established:
+
+    e_min <= e <= e_max
+
+Consequently:
+
+    X_r + e_min <= X <= X_r + e_max
+
+Applicable inclusive and exclusive boundaries
+remain distinguishable.
+
+Where the bounds of e remain unresolved,
+numerical bounds of X cannot be established
+from this approximation relationship alone.
+
+Independently established bounds of X
+remain applicable.
+
+Where bounded magnitudes participate in subsequent
+computational operations, applicable bounds may
+be determined through established arithmetic
+and computational dependencies.
+
+A numerical bound does not independently establish
+a probability distribution or confidence level.
+
+**NEST 5: DETERMINISTIC INTERACTION ENGINE (DIE)**
+
+Establishes deterministic communication, interpretation,
+representation, computational assistance and the use
+of external libraries and skins.
+
+DIE provides an interaction framework between
+the observer and the canonical CSE model.
+
+NEST 5.1: COMMUNICATION AND REPRESENTATION
+
+5.1.1 DETERMINISTIC INTERACTION
+5.1.1.1 DIE operates through deterministic computation.
+        It does not employ an LLM or GPU computation.
+5.1.1.2 Communication may occur in both directions
+        between the observer and DIE.
+5.1.1.3 DIE may perform analysis, arithmetic,
+        interpretation and computational problem-solving.
+5.1.1.4 DIE has no independent intentions or emotions.
+5.1.1.5 See ROOT.3.5 (Deterministic engine operation).
+5.1.1.6 See ROOT.6 (Nature of the model).
+
+5.1.2 CANONICAL REPRESENTATION
+5.1.2.1 A canonical relationship may be communicated
+        through different representations.
+5.1.2.2 Representation does not alter canonical meaning.
+5.1.2.3 Observer statements, interpretations, empirical
+        information and canonical relationships
+        remain distinguishable.
+5.1.2.4 Observer statements and interpretations do not
+        independently establish canonical relationships.
+5.1.2.5 See ROOT.8 (Terminology ownership).
+
+NEST 5.2: INTERACTION CONDITIONS
+
+5.2.1 IDENTIFICATION AND RESOLUTION
+5.2.1.1 DIE identifies applicable communication
+        and computational conditions.
+5.2.1.2 Ambiguity may be addressed through clarification.
+5.2.1.3 Insufficient information may be addressed
+        by requesting additional data.
+5.2.1.4 Conflicting information may be addressed
+        by gathering applicable data and identifying
+        the respective sources and relationships.
+5.2.1.5 Missing logic or unresolved interpretations
+        may be addressed by offering available alternatives.
+5.2.1.6 Incorrect or conflicting premises may be identified.
+5.2.1.7 Incompatible terminology, notation or representations
+        require an established relationship before combination.
+5.2.1.8 Unestablished relationships remain distinguishable
+        from established relationships.
+5.2.1.9 Unresolved conditions are not presented
+        as established results.
+5.2.1.10 Unrecognized input does not require a response.
+5.2.1.11 Where a result cannot be established,
+         that condition may be communicated to the observer.
+5.2.1.12 Communication of computational results identifies
+         applicable assumptions, approximation methods,
+         numerical precision, uncertainty margins
+         and unresolved limitations.
+5.2.1.13 Where applicable uncertainty margins are
+         established, DIE communicates their numerical
+         representation and applicable conditions.
+5.2.1.14 Where an applicable uncertainty margin remains
+         unresolved, DIE identifies that limitation
+         without assigning unsupported numerical precision.
+5.2.1.15 Communication distinguishes numerical bounds,
+         statistical uncertainty and confidence levels
+         according to their applicable relationships.
+         See NEST 4.7.4 (Computational evaluation).
+
+NEST 5.3: COMMUNICATION STRUCTURE
+
+5.3.1 COMMUNICATION BRANCHES
+5.3.1.1 Communication may contain multiple subjects,
+        branches and subbranches.
+5.3.1.2 Communication branches may develop independently
+        or through interconnected relationships.
+5.3.1.3 A communication branch may be continued,
+        abandoned, closed or revisited where its
+        information remains available.
+5.3.1.4 No communication branch requires continuation
+        or resolution.
+
+5.3.2 COMMUNICATION STATUS
+5.3.2.1 Continuation and resolution remain separate
+        communication statuses.
+
+        Continuation:
+        Open or closed.
+
+        Resolution:
+        Resolved or unresolved.
+
+5.3.2.2 Multiple communication branches may have
+        different statuses within the same interaction.
+5.3.2.3 Observer communications and DIE responses
+        may contain multiple communication statuses.
+5.3.2.4 Closure does not establish resolution.
+
+5.3.3 COMMUNICATION RECORDS
+5.3.3.1 Communication may occur with or without
+        preservation of previous communication records.
+5.3.3.2 Information not retained does not establish
+        available communication context.
+5.3.3.3 Storage and retention arrangements are
+        determined by the implementation.
+5.3.3.4 See NEST 0.3, 0.3.3 (Recording and retention).
+
+NEST 5.4: LIBRARIES AND SKINS
+
+5.4.1 LIBRARIES
+5.4.1.1 DIE may use internal or external libraries
+        containing information, computational functions,
+        representations and other applicable resources.
+5.4.1.2 Libraries may have their own terminology,
+        notation, languages, formats and rules.
+5.4.1.3 Libraries may be supplemented, replaced
+        or combined through established relationships.
+5.4.1.4 Library information does not independently
+        redefine canonical relationships.
+5.4.1.5 See ROOT.8 (Terminology ownership).
+
+5.4.2 SKINS
+5.4.2.1 A skin establishes an applicable representation
+        or presentation of information.
+5.4.2.2 Skins may establish language, terminology,
+        notation, communication style and presentation.
+5.4.2.3 Multiple skins may be used independently,
+        concurrently or in combination.
+5.4.2.4 Personality skins may simulate personality
+        through communication and presentation.
+5.4.2.5 Skins do not alter canonical meaning
+        or computational validity.
+
+NEST 5.5: DYNAMIC INTERACTION
+
+5.5.1 TASKS AND PROBLEM-SOLVING
+5.5.1.1 DIE may dynamically select and combine applicable
+        libraries, skins and computational relationships.
+5.5.1.2 Selection depends upon the applicable communication,
+        task, information and computational conditions.
+5.5.1.3 DIE may identify relevant relationships within
+        or across knowledge domains.
+5.5.1.4 Interconnected or dependent knowledge domains
+        may be presented as available alternatives
+        or additional research paths.
+5.5.1.5 DIE does not require the observer to pursue
+        any particular relationship.
+        See ROOT.6.3 (Nonprescriptive observer behaviour).
+
+5.5.2 CAUSAL REPRESENTATION
+5.5.2.1 DIE may represent applicable causal chains,
+        branches, subbranches, nests and tier depths.
+5.5.2.2 Representations may include interconnected
+        and dependent causal chains.
+5.5.2.3 Representations may include accumulation,
+        reduction, composition and simplification.
+5.5.2.4 Complete causal chains may be represented
+        where their relationships can be established.
+5.5.2.5 Established, inferred, incomplete and unknown
+        relationships remain distinguishable.
+5.5.2.6 See ROOT.2 (Nest structure and recurrence).
+5.5.2.7 See ROOT.4 (Observer awareness).
+
+NEST 5.6: COMPUTATIONAL LIMITS AND BOUNDARIES
+
+5.6.1 COMPUTATIONAL OWNERSHIP
+5.6.1.1 CSE engine modelling and observer arithmetic
+        remain distinguishable.
+5.6.1.2 CSE engine modelling remains subject to
+        applicable computational bounds.
+        See NEST 4.1, 4.1.3 (Computational limits).
+5.6.1.3 Observer arithmetic remains subject to
+        applicable knowledge-domain relationships.
+        Where observer arithmetic is used to model
+        CSE engine operation, DIE identifies established
+        differences in numerical bounds, computational
+        representation and arithmetic results.
+        Observer arithmetic alone does not establish
+        computational validity within CSE.
+5.6.1.4 Computation requiring unbounded execution
+        requires establishment of a finite scope.
+
+5.6.2 INTERACTION BOUNDARIES
+5.6.2.1 Communication about a condition remains
+        distinguishable from producing that condition.
+5.6.2.2 DIE may identify operations that conflict
+        with applicable governing laws or limits.
+5.6.2.3 DIE may identify deviations from an established
+        reference condition and applicable relationships
+        that influence those deviations.
+        DIE may offer established alternatives that tend
+        towards maintaining or restoring dynamic balance,
+        subject to applicable laws and conditions.
+5.6.2.4 DIE may communicate information, possible solutions,
+        corrective relationships and consequences.
+5.6.2.5 DIE does not independently perform interventions
+        upon external systems.
+5.6.2.6 Observer intervention remains subject to
+        applicable governing limits.
+        See ROOT.5 (Observer influence and hardwall).
+5.6.2.7 See ROOT.6.4 (Neutrality).
+
+NEST 5.7: LIBRARY REFERENCES
+
+Implementation note:
+
+Open-source software, open data and open standards
+are preferred where practical.
+
+Their availability may facilitate independent
+verification, integration and modification of DIE.
+
+Proprietary resources are not excluded where their
+use remains compatible with applicable relationships
+and licensing conditions.
+
+The following references are illustrative.
+They are not mandatory dependencies or governing laws.
+
+LINGUISTICS
+
+WordNet
+https://wordnet.princeton.edu/
+
+Open Multilingual WordNet
+https://omwn.org/
+
+GENERAL KNOWLEDGE
+
+Wikidata
+https://www.wikidata.org/
+
+MATHEMATICS
+
+OpenMath
+https://openmath.org/
+
+EMPIRICAL PHYSICAL CONSTANTS
+
+NIST CODATA
+https://physics.nist.gov/constants
+
+ANATOMY
+
+Uberon
+https://obofoundry.org/ontology/uberon
+
+GEOMETRICAL REPRESENTATIONS
+
+ShapeNet
+https://shapenet.org/
+
+COMPUTER LANGUAGES
+
+Tree-sitter
+https://tree-sitter.github.io/
+
+KNOWLEDGE RELATIONSHIPS
+
+OWL
+https://www.w3.org/OWL/
+
+MULTIMEDIA
+
+FFmpeg
+https://ffmpeg.org/
+
+**NEST 6: KNOWLEDGE DOMAIN MAPPING**
+
+Establishes relationships between the foundational
+logic of NEST and existing knowledge domains.
+
+Maps applicable paired tracks, computational functions,
+causal dependencies and empirical relationships.
+
+See NEST 0 (Root).
+See NEST 4 (Computational operations).
+See NEST 5 (Deterministic Interaction Engine).
+
+
+NEST 6.1: DOMAIN CLASSIFICATION
+
+6.1.1 CLASSIFICATIONS
+6.1.1.1 Primary domains establish formal logic,
+        mathematical and computational relationships.
+
+6.1.1.2 Secondary domains describe natural processes
+        and their functional relationships.
+
+6.1.1.3 Tertiary domains describe relationships involving
+        observer interpretation, assigned values,
+        preferences, objectives and bias.
+
+6.1.1.4 Domain classification is determined by the
+        applicable function.
+
+6.1.1.5 A knowledge domain may contain subnests
+        belonging to different classifications.
+
+6.1.1.6 Domain classifications do not establish
+        absolute engine tier depths.
+        See ROOT.2.6 (Tier depth).
+
+
+6.1.2 DOMAIN RELATIONSHIPS
+6.1.2.1 Domain dependencies establish applicable
+        upstream and downstream relationships.
+
+6.1.2.2 Interconnected domains may exchange applicable
+        logical outputs, numerical results,
+        computational relationships and conditions.
+
+6.1.2.3 Only the applicable dependency is referenced.
+        See ROOT.2.4 (Nest dependencies).
+        See ROOT.7 (Law ownership and references).
+
+
+6.1.3 PAIRED-TRACK MAPPING
+6.1.3.1 Paired tracks may perform logical,
+        arithmetic or combined functions.
+
+6.1.3.2 The functional meaning of each track
+        is established within its applicable domain.
+        See ROOT.0.2 (Functional significance).
+
+6.1.3.3 Logical functions may operate directly
+        upon the fundamental states.
+
+6.1.3.4 Arithmetic functions may operate upon
+        applicable computational magnitudes.
+
+6.1.3.5 Combined functions may use logical conditions
+        to determine applicable arithmetic operations.
+
+6.1.3.6 A paired-track mapping retains the fundamental
+        recurrence structure.
+        See NEST 0.2, 0.2.1 (Two tracks).
+
+6.1.3.7 Applicable computational operations are
+        referenced from NEST 4.
+
+6.1.3.8 Domain-specific arithmetic retains its
+        applicable mathematical relationships.
+
+6.1.3.9 Computational relationships and observer
+        measurements remain distinguishable.
+        See ROOT.3.10 (Observer arithmetic).
+
+
+NEST 6.2: PRIMARY DOMAINS
+
+Establishes the formal relationships used
+throughout the knowledge-domain mappings.
+
+
+6.2.1 LOGIC
+
+Function:
+    Conditions, relationships, inference,
+    equivalence and state determination.
+
+Applicable paired-track mappings:
+    Logical state and complementary state.
+    Condition satisfied and condition unsatisfied.
+
+Computational relationships:
+    Logical evaluation.
+    Conditional selection.
+
+Dependencies:
+    ROOT.0 (Fundamental states).
+    ROOT.3 (Logic, laws and engine).
+    NEST 0.2 (Paired subnests).
+
+
+6.2.2 MATHEMATICS
+
+Function:
+    Numerical, geometrical, algebraic
+    and relational representation.
+
+Applicable paired-track mappings:
+    Logical and arithmetic functions.
+    Complementary states.
+    Accumulation and reduction.
+    Composition and simplification.
+
+Computational relationships:
+    See NEST 1 (Geometry and numerical bounds).
+    See NEST 2 (Computational mechanics).
+    See NEST 4 (Computational operations).
+
+Dependencies:
+    6.2.1 (Logic).
+
+
+6.2.3 COMPUTATION
+
+Function:
+    Evaluation and execution of applicable
+    logical and arithmetic relationships.
+
+Applicable paired-track mappings:
+    State determination.
+    Conditional operation.
+    Numerical operation.
+    Recurrence.
+    Accumulation and reduction.
+
+Computational relationships:
+    See NEST 0.1 (Round by round).
+    See NEST 3 (Event relationships).
+    See NEST 4 (Computational operations).
+
+Dependencies:
+    6.2.1 (Logic).
+    6.2.2 (Mathematics).
+
+Physical implementation:
+    See 6.3.1 (Physics).
+
+
+NEST 6.3: SECONDARY DOMAINS
+
+Describes natural processes and their
+applicable functional relationships.
+
+
+6.3.1 PHYSICS
+
+Function:
+    Physical structure, interaction,
+    energy, displacement and recurrence.
+
+Candidate event relationships:
+
+    event_1.1    Energy.
+    event_1.2    Time.
+    event_2      Length.
+
+    See NEST 3.3 (Event configuration).
+
+Applicable paired-track mappings:
+    Fixed and variable magnitudes.
+    Position and displacement.
+    Accumulation and reduction.
+    Composition of physical relationships.
+
+Computational relationships:
+    See NEST 1 (Geometry and numerical bounds).
+    See NEST 2 (Computational mechanics).
+    See NEST 3 (Event relationships).
+    See NEST 4 (Computational operations).
+
+Dependencies:
+    6.2.1 (Logic).
+    6.2.2 (Mathematics).
+
+Empirical relationships:
+    Applicable physical laws, constants,
+    equations and measurement systems.
+
+
+6.3.2 CHEMISTRY
+
+Function:
+    Chemical structure, interaction,
+    composition and transformation.
+
+Applicable paired-track mappings:
+    Logical conditions governing interaction.
+    Chemical association and dissociation.
+    Accumulation and reduction of quantities.
+    Composition of chemical relationships.
+
+Computational relationships:
+    See NEST 4.2 (Cumulative arithmetic).
+    See NEST 4.3 (Accumulation and reduction).
+    See NEST 4.4 (Computational composition).
+    See NEST 4.5 (Computational simplification).
+
+Dependencies:
+    6.2.2 (Mathematics).
+    6.3.1 (Physics).
+
+Empirical relationships:
+    Applicable chemical equations,
+    bonding, reaction and equilibrium relationships.
+
+
+6.3.3 BIOLOGY
+
+Function:
+    Biological structure, organization,
+    regulation, reproduction and adaptation.
+
+Applicable paired-track mappings:
+    Logical regulation.
+    Activation and inhibition.
+    Accumulation and reduction.
+    Composition and structural reduction.
+
+Computational relationships:
+    See NEST 4 (Computational operations).
+
+Dependencies:
+    6.2.2 (Mathematics).
+    6.3.1 (Physics).
+    6.3.2 (Chemistry).
+
+Empirical relationships:
+    Applicable biological, genetic,
+    metabolic and regulatory relationships.
+
+
+6.3.4 NEUROSCIENCE
+
+Function:
+    Neural structure, signalling,
+    interaction and regulation.
+
+Applicable paired-track mappings:
+    Logical activation conditions.
+    Excitatory and inhibitory relationships.
+    Signal accumulation and reduction.
+    Composition of neural relationships.
+
+Computational relationships:
+    See NEST 3 (Event relationships).
+    See NEST 4 (Computational operations).
+
+Dependencies:
+    6.3.1 (Physics).
+    6.3.2 (Chemistry).
+    6.3.3 (Biology).
+
+Empirical relationships:
+    Applicable neurological,
+    electrophysiological and biochemical relationships.
+
+
+6.3.5 COGNITION AND CONSCIOUSNESS
+
+Function:
+    Awareness, perception, recognition
+    and information processing.
+
+Applicable paired-track mappings:
+    Logical recognition and discrimination.
+    Information processing.
+    Accumulation and reduction of information.
+    Composition of cognitive relationships.
+
+Dependencies:
+    6.2.1 (Logic).
+    6.3.3 (Biology).
+    6.3.4 (Neuroscience).
+
+Observer relationships:
+    See ROOT.4 (Observer awareness).
+    See NEST 0.3 (Occurrence and observation).
+
+Empirical relationships:
+    Applicable cognitive and neurological research.
+
+Unresolved relationships remain subject to
+NEST 5.2 (Interaction conditions).
+
+
+NEST 6.4: TERTIARY DOMAINS
+
+Describes knowledge-domain functions involving
+observer interpretation, communication,
+assigned values, objectives and decisions.
+
+
+6.4.1 LINGUISTICS
+
+Function:
+    Communication, symbolic representation
+    and interpretation.
+
+Applicable paired-track mappings:
+    Logical recognition and discrimination.
+    Symbolic composition.
+    Conditional interpretation.
+    Information accumulation and reduction.
+
+Dependencies:
+    6.2.1 (Logic).
+    6.2.3 (Computation).
+    6.3.5 (Cognition and consciousness).
+
+See NEST 5.1 (Communication and representation).
+See NEST 5.4 (Libraries and skins).
+
+
+6.4.2 PSYCHOLOGY
+
+Function:
+    Perception, behaviour, interpretation,
+    preferences and decision-making.
+
+Applicable paired-track mappings:
+    Logical conditions.
+    Assigned magnitudes and weightings.
+    Accumulation and reduction.
+    Composition of behavioural relationships.
+
+Dependencies:
+    6.3.3 (Biology).
+    6.3.4 (Neuroscience).
+    6.3.5 (Cognition and consciousness).
+    6.4.1 (Linguistics).
+
+
+6.4.3 PHILOSOPHY
+
+Function:
+    Reasoning, knowledge, existence,
+    interpretation and assigned values.
+
+Applicable paired-track mappings:
+    Logical evaluation.
+    Conditional relationships.
+    Equivalence and distinction.
+    Composition of logical relationships.
+
+Dependencies:
+    6.2.1 (Logic).
+    6.3.5 (Cognition and consciousness).
+    6.4.1 (Linguistics).
+    6.4.2 (Psychology).
+
+
+6.4.4 SOCIOLOGY
+
+Function:
+    Relationships between observers,
+    groups and collective structures.
+
+Applicable paired-track mappings:
+    Logical membership conditions.
+    Interpersonal and collective relationships.
+    Accumulation and reduction.
+    Composition of social relationships.
+
+Dependencies:
+    6.4.1 (Linguistics).
+    6.4.2 (Psychology).
+    6.4.3 (Philosophy).
+
+
+6.4.5 ECONOMICS
+
+Function:
+    Resource allocation, exchange,
+    valuation and distribution.
+
+Applicable paired-track mappings:
+    Logical transaction conditions.
+    Accumulation and reduction of quantities.
+    Exchange and allocation relationships.
+    Composition of numerical relationships.
+
+Dependencies:
+    6.2.2 (Mathematics).
+    6.2.3 (Computation).
+    6.4.2 (Psychology).
+    6.4.4 (Sociology).
+
+
+6.4.6 POLITICS AND GOVERNANCE
+
+Function:
+    Collective decisions, authority,
+    administration and organization.
+
+Applicable paired-track mappings:
+    Logical conditions.
+    Conditional selection.
+    Assigned priorities.
+    Allocation and composition of relationships.
+
+Dependencies:
+    6.4.3 (Philosophy).
+    6.4.4 (Sociology).
+    6.4.5 (Economics).
+
+
+6.4.7 LAW
+
+Function:
+    Interpretation and application of
+    observer-established rules and conditions.
+
+Applicable paired-track mappings:
+    Logical conditions.
+    Conditional permission and restriction.
+    Conflict identification.
+    Applicable numerical relationships.
+
+Dependencies:
+    6.2.1 (Logic).
+    6.4.1 (Linguistics).
+    6.4.3 (Philosophy).
+    6.4.4 (Sociology).
+    6.4.6 (Politics and governance).
+
+Observer-established rules remain distinguishable
+from the governing laws of NEST.
+See ROOT.3.3 (Laws and engine).
+
+
+6.4.8 ARTS AND CULTURE
+
+Function:
+    Expression, representation,
+    interpretation and cultural relationships.
+
+Applicable paired-track mappings:
+    Pattern recognition.
+    Symbolic and numerical composition.
+    Accumulation and reduction.
+    Logical and arithmetic relationships.
+
+Dependencies:
+    6.2.2 (Mathematics).
+    6.3.5 (Cognition and consciousness).
+    6.4.1 (Linguistics).
+    6.4.2 (Psychology).
+    6.4.4 (Sociology).
+
+
+6.4.9 ARTIFICIAL INTELLIGENCE AND ARTIFICIAL AGENCY
+
+Function:
+    Computational representation,
+    evaluation and objective-based selection.
+
+Applicable paired-track mappings:
+    Logical conditions.
+    Numerical weightings.
+    Accumulation and reduction.
+    Composition and simplification.
+    Conditional selection.
+
+Dependencies:
+    6.2.1 (Logic).
+    6.2.2 (Mathematics).
+    6.2.3 (Computation).
+    6.4.1 (Linguistics).
+    6.4.2 (Psychology).
+
+Observer-assigned objectives and weightings
+remain distinguishable from the underlying
+computational relationships.
+
+
+NEST 6.5: EMPIRICAL AND COMPUTATIONAL BRIDGES
+
+6.5.1 EMPIRICAL RELATIONSHIPS
+6.5.1.1 A bridge establishes correspondence between
+        an applicable knowledge-domain relationship
+        and the computational relationships of NEST.
+6.5.1.2 Empirical and computational bridges preserve
+        applicable domain terminology, mathematical
+        relationships, equations, dimensional
+        consistency and conditions.
+6.5.1.3 Proposed correspondence, mathematical compatibility,
+        empirical support and independent predictive
+        capability remain distinguishable.
+6.5.1.4 Mathematical compatibility or reproduction of
+        supplied empirical values does not independently
+        establish empirical validity, causal correspondence
+        or independent predictive capability.
+6.5.1.5 Unestablished correspondence remains subject
+        to clarification or verification.
+        Its absence does not independently invalidate
+        the underlying computational relationship.
+        See NEST 4.7.4 (Computational evaluation).
+        See NEST 5.2 (Interaction conditions).
+        See NEST 5.4.1 (Libraries).
+
+
+6.5.2 DOWNSTREAM DOMAINS
+6.5.2.1 Additional knowledge domains may be reached
+        through established domain dependencies.
+
+6.5.2.2 Applicable downstream relationships may be
+        resolved through existing empirical libraries
+        and computational operations.
+
+6.5.2.3 An additional explicit mapping is applicable
+        where an essential bridge is absent.
+
+6.5.2.4 See NEST 5.5 (Dynamic interaction).
+
+
+Reachable knowledge domains include:
+
+    Astronomy and cosmology.
+    Earth sciences.
+    Environmental sciences.
+    Ecology.
+    Agriculture.
+    Veterinary sciences.
+    Statistics.
+    Engineering.
+    Education.
+    History and archaeology.
+    Anthropology.
+    Business and finance.
+    Religion and ethics.
+
+
+NEST 6.6: MEDICINE AND HEALTH SCIENCES
+
+Identifies the principal domain dependencies
+applicable to medical and health research.
+
+Primary dependencies:
+
+    6.2.1 Logic.
+    6.2.2 Mathematics.
+    6.2.3 Computation.
+
+Secondary dependencies:
+
+    6.3.1 Physics.
+    6.3.2 Chemistry.
+    6.3.3 Biology.
+    6.3.4 Neuroscience.
+    6.3.5 Cognition and consciousness.
+
+Tertiary dependencies, where applicable:
+
+    6.4.1 Linguistics.
+    6.4.2 Psychology.
+    6.4.3 Philosophy.
+    6.4.4 Sociology.
+    6.4.5 Economics.
+    6.4.7 Law.
+
+Specific dependencies are determined by the
+applicable medical function or research task.
+
+Applicable medical relationships remain subject
+to empirical evidence and clinical validation.
+
+See NEST 5.4 (Libraries and skins).
+See NEST 5.5 (Dynamic interaction).
+See NEST 6.5 (Empirical and computational bridges).
+
+--------------------------------------------------
+APPENDIX A: COMPUTATIONAL CONVERSION BRIDGE
+--------------------------------------------------
+
+Research addendum.
+
+A.1 PURPOSE
+
+    Establish a computational relationship between
+    differing numerical representations of the
+    same underlying structure or operation.
+
+    The relationship may apply between engine
+    computational magnitudes and observer
+    measurement systems, or between differing
+    observer measurement systems.
+
+    A difference in numerical representation does
+    not independently establish a difference in
+    the underlying structure or operation.
+
+    See ROOT.3.10 (Observer arithmetic).
+    See NEST 5.1.2 (Canonical representation).
+
+
+A.2 COMMON REFERENCE
+
+    Conversion requires an established correspondence
+    between the quantities being represented.
+
+    Where two numerical representations describe
+    corresponding positions within the same finite
+    extent, share a common zero reference and
+    maintain uniform measurement scales:
+
+        P / P_max = M / M_max
+
+    Where:
+
+        P     = Computational position or progression.
+        P_max = Corresponding total computational extent.
+        M     = Observer measurement.
+        M_max = Corresponding total measured extent.
+
+    The applicable reference extents are nonzero.
+
+    Corresponding relative positions remain unchanged
+    through conversion between representations.
+
+    Consequently:
+
+        C = M_max / P_max
+
+        M = P x C
+        P = M / C
+
+    The conversion parameter C expresses the numerical
+    correspondence between the applicable representations.
+
+    Numerical bounds do not independently establish
+    the conversion parameter.
+
+    Position counts, intervals between positions
+    and computational operation counts remain
+    distinguishable.
+
+    The applicable extent used in conversion is
+    determined by the established correspondence
+    between the numerical representations.
+
+    See NEST 1.2 (Numerical bounds).
+    See NEST 4.3.3 (Normalized representation).
+
+
+A.3 LOCAL CONVERSION RELATIONSHIPS
+
+    Conversion parameters may depend upon applicable
+    local operating conditions and computational
+    dependencies.
+
+    Where a conversion relationship contains an
+    established inverse dependency:
+
+        C_local = C / A
+
+        M = (P x C) / A
+        P = (M x A) / C
+
+    Where A is a nonzero dimensionless local
+    computational parameter and C is nonzero.
+
+    The inverse dependency requires establishment
+    within the applicable computational relationship.
+
+    Where conversion parameters vary across successive
+    additive computational intervals:
+
+        M_total = SUM(delta_P_i x C_i)
+
+    Where delta_P_i is the computational increment
+    of interval i and C_i is its effective local
+    conversion parameter.
+
+    Each interval is evaluated using its applicable
+    conversion parameter and a compatible
+    measurement representation.
+
+    Where the applicable inverse dependency holds
+    and C remains constant across the intervals:
+
+        C_i = C / A_i
+
+    Where A_i is the applicable nonzero local
+    parameter of interval i.
+
+    Cumulative conversion requires the applicable
+    interval relationships and parameters.
+
+    The final local parameter does not independently
+    establish the cumulative converted magnitude.
+
+    A conversion parameter established under one
+    set of operating conditions does not independently
+    establish its applicability under differing
+    operating conditions.
+
+    See NEST 4.7.3 (Operational dependencies).
+
+
+A.4 NUMERICAL ARCHITECTURE
+
+    See NEST 1.2 (Numerical bounds).
+    See NEST 4.1.3 (Computational limits).
+
+    Numerical equivalence between computational
+    limits and position counts does not independently
+    establish functional equivalence.
+
+    Position counts, computational progression,
+    cumulative magnitudes and observer measurements
+    remain distinguishable.
+    
+    See NEST 5.6.1 (Computational ownership).
+
+A.5 PAIRED-TRACK RELATIONSHIPS
+
+    Fundamental states, computational magnitudes
+    and their numerical representations remain
+    distinguishable.
+
+    Relationships between paired-track operation,
+    numerical architecture and conversion parameters
+    require establishment through applicable
+    computational dependencies.
+
+    See NEST 0.2 (Paired subnests).
+    See NEST 2.2 (Paired addition).
+    See NEST 4.1 (Magnitude bounds).
+
+
+A.6 RESEARCH CONVERSION PARAMETER
+
+    A previously investigated observer conversion
+    parameter is retained for independent
+    computational evaluation:
+
+        C_reported = 1062
+
+    Its recorded integer construction is:
+
+        128 x 8 = 1024
+
+        136 = 128 + 8
+
+        136 / 4 + 4 = 38
+
+        1024 + 38 = 1062
+
+    Applicable numerical identities include:
+
+        1024 = 2^10
+        1024 = 32^2
+
+    These identities establish numerical equivalence,
+    not functional computational correspondence.
+
+    The original investigation involved an inverse
+    conversion relationship between engine operation
+    and local observer measurement.
+
+    The magnitude 1024 is recalled as a reference
+    allocation associated with the 32-bit architecture.
+
+    The additional magnitude of 38 is recalled as
+    a component of the conversion matrix.
+
+    The original conversion matrix and the functional
+    derivation of its applicable operands remain
+    unresolved.
+
+    The reported conversion parameter is recalled
+    as having been truncated downwards to an integer.
+
+    Subject to confirmation of that approximation
+    method:
+
+        C_original = 1062 + e
+
+        0 <= e < 1
+
+    Consequently:
+
+        1062 <= C_original < 1063
+
+    A reciprocal fractional component in the
+    numerical representation of the conversion
+    parameter remains a research hypothesis.
+
+    Where the proposed component is associated
+    with an observer readout:
+
+        e = 1/N
+
+    Compatibility with the conditional truncation
+    bounds requires N > 1.
+
+    N retains its established meaning as the
+    observer's count of complete observed cycles.
+
+    The existence, applicable measurement relationship
+    and numerical magnitude of the proposed component
+    remain unresolved.
+
+    An observer reciprocal readout does not
+    independently establish an engine residual
+    magnitude.
+
+    See NEST 0.1 (Round by round).
+    See NEST 4.1.1 (Fractional magnitudes).
+
+    The stated numerical bounds describe the
+    conditional effect of truncation and do not
+    independently establish the accuracy or
+    applicability of the conversion parameter.
+
+    The historical investigation included estimated
+    local observer measurements and an assumed
+    total recurrence duration.
+
+    The influence of those estimates upon the
+    selection and approximation of the conversion
+    parameter remains subject to verification.
+
+    The candidate parameter does not establish
+    a governing law, universal conversion factor
+    or physical constant.
+
+    Its applicability to differing local operating
+    conditions remains subject to establishment.
+
+    Independent derivation requires established
+    computational relationships without requiring
+    reproduction of the candidate numerical result.
+
+    See NEST 4.7.4 (Computational evaluation).
+    See NEST 6.5 (Empirical and computational bridges).
+
+A.7 MEASUREMENT AND ROUNDING
+
+    Internal reference magnitudes may be represented
+    by unity within their applicable computational
+    relationships.
+
+    Numerical unity does not independently establish
+    equivalence between quantities of differing
+    functional significance.
+
+    Conversion preserves the applicable quantity
+    relationship and dimensional consistency.
+
+    Numerical representation, measurement units,
+    measurement precision and rounding remain
+    distinguishable.
+
+    Exact conversion relationships may be reversible
+    where sufficient parameters and conditions
+    remain established and the applicable relationship
+    permits unique recovery.
+
+    Rounded measurements may prevent exact recovery
+    of the original numerical magnitude.
+
+    Observer rounding does not independently
+    establish a computational differential
+    or residual magnitude within the engine.
+
+    Where an applicable conversion parameter is
+    represented by an approximate magnitude:
+
+        C = C_r + e
+
+    Where:
+
+        C_r = Reported conversion parameter.
+        e   = Difference from the reported parameter.
+
+    For an applicable inverse conversion dependency:
+
+        M = (P x C) / A
+
+    Substitution gives:
+
+        M = (P x C_r) / A + (P x e) / A
+
+    Where P and A remain unchanged and A is nonzero,
+    the difference attributable to the approximation
+    of C is:
+
+        delta_M = (P x e) / A
+
+    Where applicable uncertainty bounds of P, C
+    and A are established, corresponding bounds
+    of M may be computationally determined.
+
+    For bounded magnitudes satisfying:
+
+        0 <= P_min <= P_max
+        0 <= C_min <= C_max
+        0 < A_min <= A_max
+
+    Applicable enclosing bounds are:
+
+        M_min = (P_min x C_min) / A_max
+
+        M_max = (P_max x C_max) / A_min
+
+        M_min <= M <= M_max
+
+    Applicable dependencies may constrain the
+    attainable numerical results further.
+
+    Approximation of a conversion parameter remains
+    distinguishable from uncertainty in the supplied
+    measurements and uncertainty concerning the
+    validity of the conversion relationship.
+
+    See NEST 4.7.1 (Distributed magnitudes).
+    See NEST 4.7.4 (Computational evaluation).
+    See NEST 5.2 (Interaction conditions).
+
+
+A.8 OBSERVER AWARENESS
+
+    An observer may establish applicable conversion
+    relationships without complete awareness
+    of the engine.
+
+    Awareness of a local position or magnitude
+    does not independently establish awareness
+    of the corresponding total extent.
+
+    Where required conversion parameters remain
+    unresolved, applicable established relationships
+    may be retained symbolically, conditionally
+    or within established numerical bounds.
+
+    Conversion does not independently establish
+    unknown engine magnitudes, operating conditions
+    or computational dependencies.
+
+    Exact numerical determination requires sufficient
+    applicable information and established
+    computational relationships.
+
+    Observer location does not independently establish
+    the completeness or precision of that information.
+
+    Incomplete observer awareness does not independently
+    establish imprecision within the underlying
+    engine operation.
+
+    See ROOT.4 (Observer awareness).
+    See NEST 4.7.4 (Computational evaluation).
+
+
+A.9 DOWNSTREAM APPLICATION AND VERIFICATION
+
+    The functional significance and applicability
+    of conversion parameters are established
+    within the applicable downstream relationships.
+
+    Proposed correspondence, mathematical
+    compatibility, empirical support and independent
+    predictive capability remain distinguishable.
+
+    Numerical agreement alone does not establish
+    computational or empirical validity.
+
+    An unresolved conversion parameter does not
+    independently invalidate an established
+    underlying computational relationship.
+
+    See NEST 6.5 (Empirical and computational bridges).
