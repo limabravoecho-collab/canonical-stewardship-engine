@@ -15,6 +15,14 @@ It is intended to support:
 
 NEST is human-readable, domain-neutral and independent of any particular programming language, operating system or AI platform.
 
+## Proposed Cosmological Model
+
+The author offers this alternative model candidate for independent investigation and evaluation.
+
+The universe is a closed-loop sphere of fixed spatial extent. Within it, complementary dual-state cycles expand from and contract towards a common origin, giving rise to finite voids and energy clusters with bounded gap expansion rates. These formations constitute nested structures whose coupled displacement and interdependent operations are governed by deterministic laws of recurrence, accumulation, reduction, redistribution and dynamic balance.
+
+Internal observers are subject to the same operational limits, constraining their capacity to observe the system.
+
 ## Canonical Specification
 
 The authoritative specification is contained in:
@@ -30,6 +38,8 @@ The objective of applying NEST is productive investigation, not demonstration of
 The Canonical Stewardship Engine is a complete rewrite and successor to the Canonical Substrate Engine.
 
 The Substrate version is retired and retained solely as a historical research reference.
+
+Its historical laws, computational relationships, implementations and research hypotheses do not constitute the current Canonical Stewardship Engine specification.
 
 [Retired Canonical Substrate Engine](https://github.com/limabravoecho-collab/canonical-substrate-engine)
 
