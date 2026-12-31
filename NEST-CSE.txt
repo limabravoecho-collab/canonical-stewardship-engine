@@ -14,6 +14,14 @@ Individual knowledge domains retain their own terminology, arithmetic and applic
 
 NEST is human-readable, descriptive and neutral. It does not prescribe observer behaviour, assign moral or ethical value, or claim complete knowledge of the engine it describes.
 
+**PROPOSED COSMOLOGICAL MODEL**
+
+The author offers this alternative model candidate for independent investigation and evaluation.
+
+The universe is a closed-loop sphere of fixed spatial extent. Within it, complementary dual-state cycles expand from and contract towards a common origin, giving rise to finite voids and energy clusters with bounded gap expansion rates. These formations constitute nested structures whose coupled displacement and interdependent operations are governed by deterministic laws of recurrence, accumulation, reduction, redistribution and dynamic balance.
+
+Internal observers are subject to the same operational limits, constraining their capacity to observe the system.
+
 **USING NEST**
 
 NEST may be used by human researchers, computational systems and AI-assisted research tools as a general logic lens.
